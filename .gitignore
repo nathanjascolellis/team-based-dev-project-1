@@ -20,6 +20,13 @@ Switch Blade 2D/[Bb]uild/
 Switch Blade 2D/[Bb]uilds/
 Switch Blade 2D/[Ll]ogs/
 Switch Blade 2D/[Uu]ser[Ss]ettings/
+New Version of SwitchBlade 2D (3.23.f1)/[Ll]ibrary/
+New Version of SwitchBlade 2D (3.23.f1)/[Tt]emp/
+New Version of SwitchBlade 2D (3.23.f1)/[Oo]bj/
+New Version of SwitchBlade 2D (3.23.f1)/[Bb]uild/
+New Version of SwitchBlade 2D (3.23.f1)/[Bb]uilds/
+New Version of SwitchBlade 2D (3.23.f1)/[Ll]ogs/
+New Version of SwitchBlade 2D (3.23.f1)/[Uu]ser[Ss]ettings/
 *.log
 
 # By default unity supports Blender asset imports, *.blend1 blender files do not need to be commited to version control.
@@ -30,10 +37,12 @@ Switch Blade 2D/[Uu]ser[Ss]ettings/
 # They also could contain extremely sensitive data
 /[Mm]emoryCaptures/
 Switch Blade 2D/[Mm]emoryCaptures/
+New Version of SwitchBlade 2D (3.23.f1)/[Mm]emoryCaptures/
 
 # Recordings can get excessive in size
 /[Rr]ecordings/
 Switch Blade 2D/[Rr]ecordings/
+New Version of SwitchBlade 2D (3.23.f1)/[Rr]ecordings/
 
 # Uncomment this line if you wish to ignore the asset store tools plugin
 # /[Aa]ssets/AssetStoreTools*
