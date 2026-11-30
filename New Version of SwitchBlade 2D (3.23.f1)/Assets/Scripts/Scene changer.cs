@@ -25,7 +25,7 @@ public class Scenechanger : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.R))
         {
-            SceneManager.LoadScene("Main Menu");
+            SceneManager.LoadScene("Title Screen");
             Debug.Log("Start scene Controls");
         }
       if(SceneNumber == 0)
@@ -40,13 +40,18 @@ public class Scenechanger : MonoBehaviour
         {
             EndSceneControls();
         }
+      else if (SceneNumber == 3)
+      {
+          int sceneID = 0;
+          MoveToScene(sceneID: int playerID: sceneID);
+      }
        
     }
     public void StartSceneControls()
     {
       if(Input.GetKeyDown(KeyCode.Return))
         {
-            SceneManager.LoadScene("SampleScene");
+            SceneManager.LoadScene("Title Screen");
         }   
     }    
 
@@ -73,7 +78,17 @@ public class Scenechanger : MonoBehaviour
 
     public void MoveToScene(int sceneID)
     {
-        SceneManager.LoadScene(sceneID);
+        SceneManager.LoadScene("Level 1");
+    }
+
+    public void MoveToScene(int sceneID, int playerID)
+    {
+        SceneManager.LoadScene("Level 2");
+    }
+
+    public void MoveToScene(int sceneID, int playerID, int e)
+    {
+        SceneManager.LoadScene("Level 3");
     }
 }
 

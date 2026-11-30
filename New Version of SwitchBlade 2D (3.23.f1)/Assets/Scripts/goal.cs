@@ -28,12 +28,12 @@ public class goal : MonoBehaviour
             }
              if(transform.position.x < collision.gameObject.transform.position.x)
             {
-                SceneManager.LoadScene("Level 1 Win");
+                SceneManager.LoadScene("Level 1 Win!");
                 //PlayerControllerScript.TakeDamage(0);
             }
              if(transform.position.x > collision.gameObject.transform.position.x)
             {
-                SceneManager.LoadScene("Level 1 Win");
+                SceneManager.LoadScene("Level 1 Win!");
                 //PlayerControllerScript.TakeDamage(0);
             }
 
