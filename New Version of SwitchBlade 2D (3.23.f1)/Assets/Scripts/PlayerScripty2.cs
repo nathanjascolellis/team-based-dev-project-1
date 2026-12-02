@@ -8,8 +8,6 @@ public class PlayerScripty2 : MonoBehaviour
     public GameObject WoodBlade; 
     public Rigidbody2D playerBody;
     Collider2D crash;
-    int jumpsUsed;
-    int maxJumps;
     string playerState;
     public float jumpForce = 10;
     public bool isJumping = false;
@@ -39,8 +37,6 @@ public class PlayerScripty2 : MonoBehaviour
     {
         // establish variables
         playerRB = GetComponent<Rigidbody2D>();
-        jumpsUsed = 0;
-        maxJumps = 2;
         //   jumpForce = new Vector2(0f, 6.5f);
     }
 

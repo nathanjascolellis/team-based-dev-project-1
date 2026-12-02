@@ -23,10 +23,17 @@ public class Scenechanger : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.R))
+        if (Input.GetKeyDown(KeyCode.Return))
         {
             SceneManager.LoadScene("Title Screen");
             Debug.Log("Start scene Controls");
+        }
+        else if (Input.GetKeyDown(KeyCode.P))
+        {
+            Debug.Log("Level 2 Loaded");
+
+            SceneManager.LoadScene("Level 2");
+      
         }
       if(SceneNumber == 0)
       {
@@ -42,8 +49,7 @@ public class Scenechanger : MonoBehaviour
         }
       else if (SceneNumber == 3)
       {
-          int sceneID = 0;
-          MoveToScene(sceneID: int playerID: sceneID);
+          MoveToScene();
       }
        
     }
@@ -52,7 +58,15 @@ public class Scenechanger : MonoBehaviour
       if(Input.GetKeyDown(KeyCode.Return))
         {
             SceneManager.LoadScene("Title Screen");
+            Debug.Log("Title Loaded");
         }   
+      else if (Input.GetKeyDown(KeyCode.P))
+      {
+          Debug.Log("Level 2 Loaded");
+
+          SceneManager.LoadScene("Level 2");
+      
+      }
     }    
 
     public void SampleSceneControls()
@@ -60,9 +74,9 @@ public class Scenechanger : MonoBehaviour
         // if (Input.GetKeyDown(KeyCode.R))
         // {
         //     SceneManager.LoadScene("StartScene");
-        //     Debug.Log("Start scene Controls");
+        //    s Debug.Log("Start scene Controls");
         // }
-        Debug.Log("Main Scene Controls");
+//        Debug.Log("Main Scene Controls");
     }
 
     public void EndSceneControls()
@@ -81,12 +95,17 @@ public class Scenechanger : MonoBehaviour
         SceneManager.LoadScene("Level 1");
     }
 
-    public void MoveToScene(int sceneID, int playerID)
-    {
-        SceneManager.LoadScene("Level 2");
-    }
+    // public void MoveToScene2(int sceneID)
+    // {
+    //     if (Input.GetKeyDown(KeyCode.P))
+    //     {
+    //         Debug.Log("Level 2 Loaded");
+    //
+    //         SceneManager.LoadScene("Level 2");
+    //     }
+    // }
 
-    public void MoveToScene(int sceneID, int playerID, int e)
+    public void MoveToScene3()
     {
         SceneManager.LoadScene("Level 3");
     }
