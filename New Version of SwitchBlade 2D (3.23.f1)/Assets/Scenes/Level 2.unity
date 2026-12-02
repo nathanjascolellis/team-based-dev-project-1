@@ -151,6 +151,10 @@ PrefabInstance:
       propertyPath: 'patrolPoints.Array.data[1]'
       value: 
       objectReference: {fileID: 636792917}
+    - target: {fileID: 2034104331577800272, guid: 4b6b51c8328302e4bbc1899b6acaa7ca, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -7458002995222167595, guid: a1ec1beb67c1447b59d55c6ded6b6958, type: 3}
     - target: {fileID: 2151070263790480597, guid: 4b6b51c8328302e4bbc1899b6acaa7ca, type: 3}
       propertyPath: m_Constraints
       value: 4
@@ -259,7 +263,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 4.02, y: 6.27}
+    oldSize: {x: 4.7, y: 6.4}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -299,6 +303,10 @@ PrefabInstance:
       propertyPath: 'patrolPoints.Array.data[1]'
       value: 
       objectReference: {fileID: 1165987375}
+    - target: {fileID: 2034104331577800272, guid: 4b6b51c8328302e4bbc1899b6acaa7ca, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -7458002995222167595, guid: a1ec1beb67c1447b59d55c6ded6b6958, type: 3}
     - target: {fileID: 2151070263790480597, guid: 4b6b51c8328302e4bbc1899b6acaa7ca, type: 3}
       propertyPath: m_Constraints
       value: 4
@@ -407,7 +415,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 4.02, y: 6.27}
+    oldSize: {x: 4.7, y: 6.4}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -586,6 +594,10 @@ PrefabInstance:
       propertyPath: 'patrolPoints.Array.data[1]'
       value: 
       objectReference: {fileID: 335804350}
+    - target: {fileID: 2034104331577800272, guid: 4b6b51c8328302e4bbc1899b6acaa7ca, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -7458002995222167595, guid: a1ec1beb67c1447b59d55c6ded6b6958, type: 3}
     - target: {fileID: 2151070263790480597, guid: 4b6b51c8328302e4bbc1899b6acaa7ca, type: 3}
       propertyPath: m_Constraints
       value: 4
@@ -891,7 +903,7 @@ GameObject:
   - component: {fileID: 510125441}
   - component: {fileID: 510125445}
   m_Layer: 0
-  m_Name: Square
+  m_Name: Goal
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -990,8 +1002,8 @@ Transform:
   m_GameObject: {fileID: 510125440}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -5.41, y: -0.49, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 96.7, y: 14.9, z: 0}
+  m_LocalScale: {x: 5, y: 5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -1509,6 +1521,10 @@ PrefabInstance:
       propertyPath: 'patrolPoints.Array.data[1]'
       value: 
       objectReference: {fileID: 796636696}
+    - target: {fileID: 2034104331577800272, guid: 4b6b51c8328302e4bbc1899b6acaa7ca, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -7458002995222167595, guid: a1ec1beb67c1447b59d55c6ded6b6958, type: 3}
     - target: {fileID: 2151070263790480597, guid: 4b6b51c8328302e4bbc1899b6acaa7ca, type: 3}
       propertyPath: m_Constraints
       value: 4
@@ -1617,7 +1633,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 4.02, y: 6.27}
+    oldSize: {x: 4.7, y: 6.4}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -1693,6 +1709,10 @@ PrefabInstance:
       propertyPath: 'patrolPoints.Array.data[1]'
       value: 
       objectReference: {fileID: 261587872}
+    - target: {fileID: 2034104331577800272, guid: 4b6b51c8328302e4bbc1899b6acaa7ca, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -7458002995222167595, guid: a1ec1beb67c1447b59d55c6ded6b6958, type: 3}
     - target: {fileID: 2151070263790480597, guid: 4b6b51c8328302e4bbc1899b6acaa7ca, type: 3}
       propertyPath: m_Constraints
       value: 4
@@ -1801,7 +1821,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 4.02, y: 6.27}
+    oldSize: {x: 4.7, y: 6.4}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -2035,7 +2055,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 4.02, y: 6.27}
+    oldSize: {x: 4.6, y: 6.4}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -2398,7 +2418,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 4.02, y: 6.27}
+    oldSize: {x: 4.7, y: 6.4}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -2469,6 +2489,10 @@ PrefabInstance:
       propertyPath: 'patrolPoints.Array.data[1]'
       value: 
       objectReference: {fileID: 1612011262}
+    - target: {fileID: 2034104331577800272, guid: 4b6b51c8328302e4bbc1899b6acaa7ca, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -7458002995222167595, guid: a1ec1beb67c1447b59d55c6ded6b6958, type: 3}
     - target: {fileID: 2151070263790480597, guid: 4b6b51c8328302e4bbc1899b6acaa7ca, type: 3}
       propertyPath: m_Constraints
       value: 4
@@ -2577,7 +2601,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 4.02, y: 6.27}
+    oldSize: {x: 4.7, y: 6.4}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -2617,6 +2641,10 @@ PrefabInstance:
       propertyPath: 'patrolPoints.Array.data[1]'
       value: 
       objectReference: {fileID: 260412915}
+    - target: {fileID: 2034104331577800272, guid: 4b6b51c8328302e4bbc1899b6acaa7ca, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -7458002995222167595, guid: a1ec1beb67c1447b59d55c6ded6b6958, type: 3}
     - target: {fileID: 2151070263790480597, guid: 4b6b51c8328302e4bbc1899b6acaa7ca, type: 3}
       propertyPath: m_Constraints
       value: 4
@@ -2725,7 +2753,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 4.02, y: 6.27}
+    oldSize: {x: 4.7, y: 6.4}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -3222,6 +3250,10 @@ PrefabInstance:
       propertyPath: m_TagString
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 6110728336763333953, guid: bd6e6d66e15169145a372ffe504831d6, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -3200600153141133842, guid: c6c3e000b8a8c4c27a4b2feaedbfb0cf, type: 3}
     - target: {fileID: 6431083458482288918, guid: bd6e6d66e15169145a372ffe504831d6, type: 3}
       propertyPath: OnGround
       value: 1
