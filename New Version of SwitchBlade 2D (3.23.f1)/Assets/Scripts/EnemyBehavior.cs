@@ -10,13 +10,27 @@ public class EnemyBehavior : MonoBehaviour
     //My personal stats
     public float Speed = 2;
     public float Gravity = 3;
+    public int damage;
+    
+    public PlayerScripty2 PlayerControllerScript;
+    
+    //Move da enemy
+    public Transform [] patrolPoints;
+    public float moveSpeed = 3;
+    public int patrolDestination;
 
     //Variables I use to track my state
     public bool OnGround = false;
     public bool FacingLeft = false;
 
+    void Start()
+    {
+        damage = 5; 
+    }
+
     void Update()
     {
+        
         //I'll use this variable to track the movement I want
         //By default, I move like I moved last frame
         Vector2 vel = RB.linearVelocity;
@@ -39,17 +53,26 @@ public class EnemyBehavior : MonoBehaviour
         {
             Destroy(gameObject);
         }
+        EnemyMovement(); 
 
     }
 
-    private void OnCollisionEnter2D(Collision2D other)
+    private void OnCollisionEnter2D(Collision2D collision)
     {
-        //If I hit something, and the collider of mine that
-        //hit it was my nose, turn around
-        if (other.otherCollider == Nose)
+        if(collision.gameObject.tag == "Player")
         {
-            TurnAround();
+            //Debug.Log("hit player");
+            if(transform.position.y + 1 < collision.gameObject.transform.position.y)
+             //if(transform.position.y < collision.gameObject.transform.position.y)
+            {
+                PlayerControllerScript.TakeDamage(damage);
+            }
+            else if (transform.position.x < collision.gameObject.transform.position.x)
+            {
+                PlayerControllerScript.TakeDamage(damage);
+            }
         }
+        
     }
 
     //Toggle me to turn around
@@ -64,4 +87,29 @@ public class EnemyBehavior : MonoBehaviour
             transform.localScale = new Vector3(1, 1, 1);
     }
  
+    
+    private void EnemyMovement()
+    {
+        if (patrolDestination ==0)
+        {
+            transform.position = Vector3.MoveTowards(transform.position, patrolPoints[0].position, moveSpeed * Time.deltaTime);
+           
+            if (Vector3.Distance(transform.position, patrolPoints[0].position) < 0.5)
+            {
+                patrolDestination = 1;
+            }
+        }
+
+        if (patrolDestination == 1)
+        {
+            transform.position = Vector3.MoveTowards(transform.position, patrolPoints[1].position, moveSpeed * Time.deltaTime);
+           
+            if (Vector3.Distance(transform.position, patrolPoints[1].position) < 0.5)
+            {
+                patrolDestination = 0;
+            }
+            // Debug.Log("change direction");
+        }
+    }
+    
 }
