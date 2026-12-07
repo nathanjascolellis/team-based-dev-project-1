@@ -443,7 +443,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0bfbb685860384b17ab6496f0b979d03, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  slider: {fileID: 0}
+  slider: {fileID: 329427261}
 --- !u!1001 &354956534
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1585,7 +1585,7 @@ MonoBehaviour:
   Jumpy: 1
   maxHealth: 20
   currentHealth: 0
-  HealthBarScript: {fileID: 0}
+  HealthBarScript: {fileID: 329427262}
   flippedLeft: 0
   facingLeft: 0
   Speed: 4
@@ -2331,7 +2331,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   Timer: 60
-  TimeTxt: {fileID: 0}
+  TimeTxt: {fileID: 1805776690}
 --- !u!114 &1805776690
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -149,7 +149,7 @@ public class PlayerScripty2 : MonoBehaviour
 
         if (currentHealth <= 0)
         {
-            SceneManager.LoadScene("EndScene");
+            SceneManager.LoadScene("DiedScene");
         }
          Debug.Log("take damage");
     } 

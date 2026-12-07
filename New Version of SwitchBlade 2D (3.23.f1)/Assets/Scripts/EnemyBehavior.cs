@@ -23,9 +23,14 @@ public class EnemyBehavior : MonoBehaviour
     public bool OnGround = false;
     public bool FacingLeft = false;
 
+    void Start()
+    {
+        damage = 5; 
+    }
+
     void Update()
     {
-        damage = 5;
+        
         //I'll use this variable to track the movement I want
         //By default, I move like I moved last frame
         Vector2 vel = RB.linearVelocity;
@@ -62,7 +67,12 @@ public class EnemyBehavior : MonoBehaviour
             {
                 PlayerControllerScript.TakeDamage(damage);
             }
+            else if (transform.position.x < collision.gameObject.transform.position.x)
+            {
+                PlayerControllerScript.TakeDamage(damage);
+            }
         }
+        
     }
 
     //Toggle me to turn around
