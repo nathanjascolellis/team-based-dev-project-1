@@ -12,6 +12,11 @@ public class PlayerScripty2 : MonoBehaviour
     public float jumpForce = 10;
     public bool isJumping = false;
     public float Jumpy = 1;
+    public int maxHealth = 20;
+    public int currentHealth;
+    public HealthBar HealthBarScript;
+    public bool flippedLeft; //keeps track of which way our sprite is currently facing
+    public bool facingLeft; //keeps track of which way our sprite should be face facing
 
     public float Speed = 4;
 
@@ -77,16 +82,7 @@ public class PlayerScripty2 : MonoBehaviour
     }
 
 
-
-    // events that happen when the player collides with something
-    //  void OnCollisionEnter2D(Collision2D other)
-    //  {
-    //     Golpozt GOAL = other.gameObject.GetComponent<Golpozt>();
-    //     if (other.gameObject.CompareTag("GOAL"))
-    // {
-    //  SceneManager.LoadScene("Level 1 Win");
-    // }
-    // }
+    
 
     public void Jump()
     {
@@ -146,6 +142,32 @@ public class PlayerScripty2 : MonoBehaviour
         playerBody.linearVelocity = vel;
         //transform.position = newPos;
     }
-   // public void 
+    public void TakeDamage(int damage)
+    {
+        currentHealth -= damage;
+        HealthBarScript.SetHealth(currentHealth);
+
+        if (currentHealth <= 0)
+        {
+            SceneManager.LoadScene("EndScene");
+        }
+         Debug.Log("take damage");
+    } 
+    void Flip (bool facingLeft)
+    {
+        //Debug.Log("Flip() called. facingRight = " + facingRight);
+        if (facingLeft && !flippedLeft) //if player is facing Left but flipped Right (NOT flipped Left)...
+        {
+
+            transform.Rotate(0, -180, 0);//flip the whole sprite and it's childed Launch point                              
+            flippedLeft = true; //flippedLeft = true
+        }
+        if (!facingLeft && flippedLeft) //if player is facing right (NOT facing Left) but flipped Left...
+        {
+
+            transform.Rotate(0, -180, 0);//flip the whole sprite and it's childed Launch point 
+            flippedLeft = false; //flippedLeft = false
+        }
+    }
 
 }
