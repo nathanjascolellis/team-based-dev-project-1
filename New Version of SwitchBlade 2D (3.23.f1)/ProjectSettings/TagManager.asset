@@ -8,6 +8,7 @@ TagManager:
   - Goalie
   - EnemyController
   - SwitchWeapon
+  - PlayerBlade
   layers:
   - Default
   - TransparentFX
