@@ -114,7 +114,13 @@ public class PlayerScripty2 : MonoBehaviour
             {
                 isJumping = false;
             }
-            // isJumping = false;
+            
+        }
+        if(collision.gameObject.tag == "Lava")
+        {
+            // Debug.Log("lava hit");
+            TakeDamage(200);
+            isJumping = false;
         }
     }
     private void MovePlayer()
