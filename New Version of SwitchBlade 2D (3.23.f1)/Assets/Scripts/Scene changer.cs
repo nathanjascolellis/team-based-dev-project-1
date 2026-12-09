@@ -87,7 +87,7 @@ public class Scenechanger : MonoBehaviour
 
     public void MoveToScene()
     {
-        SceneManager.LoadScene("SampleScene");
+        SceneManager.LoadScene("N/A");
     }
 
     public void MoveToScene(int sceneID)

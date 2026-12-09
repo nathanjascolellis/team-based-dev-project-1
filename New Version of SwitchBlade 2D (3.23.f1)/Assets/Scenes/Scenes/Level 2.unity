@@ -140,6 +140,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1566401575}
     - target: {fileID: -2774393643728424637, guid: 4b6b51c8328302e4bbc1899b6acaa7ca, type: 3}
+      propertyPath: PlayerControllerScript
+      value: 
+      objectReference: {fileID: 1419125898}
+    - target: {fileID: -2774393643728424637, guid: 4b6b51c8328302e4bbc1899b6acaa7ca, type: 3}
       propertyPath: patrolPoints.Array.size
       value: 2
       objectReference: {fileID: 0}
@@ -291,6 +295,10 @@ PrefabInstance:
       propertyPath: Nose
       value: 
       objectReference: {fileID: 1566401575}
+    - target: {fileID: -2774393643728424637, guid: 4b6b51c8328302e4bbc1899b6acaa7ca, type: 3}
+      propertyPath: PlayerControllerScript
+      value: 
+      objectReference: {fileID: 1419125898}
     - target: {fileID: -2774393643728424637, guid: 4b6b51c8328302e4bbc1899b6acaa7ca, type: 3}
       propertyPath: patrolPoints.Array.size
       value: 2
@@ -550,8 +558,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f0839adb397854561b092a868b8acc4b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  Timer: 60
-  TimeTxt: {fileID: 0}
+  Timer: 0
+  TimeTxt: {fileID: 241043380}
 --- !u!114 &241043380
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -572,7 +580,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Timer: 60 '
+  m_text: 'Timer: 0'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -734,6 +742,10 @@ PrefabInstance:
       propertyPath: Nose
       value: 
       objectReference: {fileID: 1566401575}
+    - target: {fileID: -2774393643728424637, guid: 4b6b51c8328302e4bbc1899b6acaa7ca, type: 3}
+      propertyPath: PlayerControllerScript
+      value: 
+      objectReference: {fileID: 1419125898}
     - target: {fileID: -2774393643728424637, guid: 4b6b51c8328302e4bbc1899b6acaa7ca, type: 3}
       propertyPath: patrolPoints.Array.size
       value: 2
@@ -1218,7 +1230,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0bfbb685860384b17ab6496f0b979d03, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  slider: {fileID: 0}
+  slider: {fileID: 503534859}
 --- !u!1 &510125440
 GameObject:
   m_ObjectHideFlags: 0
@@ -1832,6 +1844,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1566401575}
     - target: {fileID: -2774393643728424637, guid: 4b6b51c8328302e4bbc1899b6acaa7ca, type: 3}
+      propertyPath: damage
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: -2774393643728424637, guid: 4b6b51c8328302e4bbc1899b6acaa7ca, type: 3}
       propertyPath: OnGround
       value: 1
       objectReference: {fileID: 0}
@@ -1839,6 +1855,10 @@ PrefabInstance:
       propertyPath: FacingLeft
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -2774393643728424637, guid: 4b6b51c8328302e4bbc1899b6acaa7ca, type: 3}
+      propertyPath: PlayerControllerScript
+      value: 
+      objectReference: {fileID: 1419125898}
     - target: {fileID: -2774393643728424637, guid: 4b6b51c8328302e4bbc1899b6acaa7ca, type: 3}
       propertyPath: patrolPoints.Array.size
       value: 2
@@ -2130,6 +2150,10 @@ PrefabInstance:
       propertyPath: Nose
       value: 
       objectReference: {fileID: 1566401575}
+    - target: {fileID: -2774393643728424637, guid: 4b6b51c8328302e4bbc1899b6acaa7ca, type: 3}
+      propertyPath: PlayerControllerScript
+      value: 
+      objectReference: {fileID: 1419125898}
     - target: {fileID: -2774393643728424637, guid: 4b6b51c8328302e4bbc1899b6acaa7ca, type: 3}
       propertyPath: patrolPoints.Array.size
       value: 2
@@ -2513,6 +2537,11 @@ MonoBehaviour:
   jumpForce: 10
   isJumping: 0
   Jumpy: 1
+  maxHealth: 20
+  currentHealth: 0
+  HealthBarScript: {fileID: 503534860}
+  flippedLeft: 0
+  facingLeft: 0
   Speed: 4
   OnGround: 1
   FacingLeft: 1
@@ -2986,6 +3015,14 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1566401575}
     - target: {fileID: -2774393643728424637, guid: 4b6b51c8328302e4bbc1899b6acaa7ca, type: 3}
+      propertyPath: damage
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: -2774393643728424637, guid: 4b6b51c8328302e4bbc1899b6acaa7ca, type: 3}
+      propertyPath: PlayerControllerScript
+      value: 
+      objectReference: {fileID: 1419125898}
+    - target: {fileID: -2774393643728424637, guid: 4b6b51c8328302e4bbc1899b6acaa7ca, type: 3}
       propertyPath: patrolPoints.Array.size
       value: 2
       objectReference: {fileID: 0}
@@ -3138,6 +3175,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1566401575}
     - target: {fileID: -2774393643728424637, guid: 4b6b51c8328302e4bbc1899b6acaa7ca, type: 3}
+      propertyPath: PlayerControllerScript
+      value: 
+      objectReference: {fileID: 1419125898}
+    - target: {fileID: -2774393643728424637, guid: 4b6b51c8328302e4bbc1899b6acaa7ca, type: 3}
       propertyPath: patrolPoints.Array.size
       value: 2
       objectReference: {fileID: 0}
@@ -3171,7 +3212,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8977022473324222612, guid: 4b6b51c8328302e4bbc1899b6acaa7ca, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 14.2
+      value: 13.67
       objectReference: {fileID: 0}
     - target: {fileID: 8977022473324222612, guid: 4b6b51c8328302e4bbc1899b6acaa7ca, type: 3}
       propertyPath: m_LocalPosition.z
@@ -3570,6 +3611,22 @@ PrefabInstance:
     - target: {fileID: 2931029243551813124, guid: 4ea6327920b5cae44a3c8fa61d168116, type: 3}
       propertyPath: m_LocalPosition.y
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3625759462255661570, guid: 4ea6327920b5cae44a3c8fa61d168116, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 12.842697
+      objectReference: {fileID: 0}
+    - target: {fileID: 5612003758583087721, guid: 4ea6327920b5cae44a3c8fa61d168116, type: 3}
+      propertyPath: m_Color.b
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5612003758583087721, guid: 4ea6327920b5cae44a3c8fa61d168116, type: 3}
+      propertyPath: m_Color.g
+      value: 0.44483572
+      objectReference: {fileID: 0}
+    - target: {fileID: 5612003758583087721, guid: 4ea6327920b5cae44a3c8fa61d168116, type: 3}
+      propertyPath: m_Color.r
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6559119122995242687, guid: 4ea6327920b5cae44a3c8fa61d168116, type: 3}
       propertyPath: m_LocalScale.y
