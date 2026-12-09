@@ -105,9 +105,14 @@ public class PlayerScripty2 : MonoBehaviour
     {
         if(collision.gameObject.tag  == "Platform")
         {
-            if (transform.position.y <= collision.gameObject.transform.position.y)
+            if (transform.position.y + 1 < collision.gameObject.transform.position.y)
             {
-                Debug.Log("too far down!");
+                isJumping = true;
+            }
+
+            if (transform.position.x > collision.gameObject.transform.position.x)
+            {
+                isJumping = true;
             }
 
             else

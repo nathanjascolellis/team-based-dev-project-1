@@ -13,11 +13,11 @@ public class TimeScript : MonoBehaviour
     {
         TimeTxt.text = "Timer: " + Mathf.Round(Timer);
         {
-	    Timer -= Time.deltaTime;
-	 if (Timer <= 0)
-	    {
-		    SceneManager.LoadScene("EndScene");
-	    }
+	    Timer += Time.deltaTime;
+	 // if (Timer <= 0)
+	 //    {
+		//     SceneManager.LoadScene("EndScene");
+	 //    }
       }
     }  
 }
