@@ -2513,6 +2513,11 @@ MonoBehaviour:
   jumpForce: 10
   isJumping: 0
   Jumpy: 1
+  maxHealth: 20
+  currentHealth: 0
+  HealthBarScript: {fileID: 0}
+  flippedLeft: 0
+  facingLeft: 0
   Speed: 4
   OnGround: 1
   FacingLeft: 1
@@ -3537,19 +3542,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2895952999641493814, guid: 4ea6327920b5cae44a3c8fa61d168116, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 1
+      value: 0.9999987
       objectReference: {fileID: 0}
     - target: {fileID: 2895952999641493814, guid: 4ea6327920b5cae44a3c8fa61d168116, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 2895952999641493814, guid: 4ea6327920b5cae44a3c8fa61d168116, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 2895952999641493814, guid: 4ea6327920b5cae44a3c8fa61d168116, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: 0.0016400593
       objectReference: {fileID: 0}
     - target: {fileID: 2895952999641493814, guid: 4ea6327920b5cae44a3c8fa61d168116, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -3561,7 +3566,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2895952999641493814, guid: 4ea6327920b5cae44a3c8fa61d168116, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
+      value: 0.188
       objectReference: {fileID: 0}
     - target: {fileID: 2931029243551813124, guid: 4ea6327920b5cae44a3c8fa61d168116, type: 3}
       propertyPath: m_LocalPosition.x
