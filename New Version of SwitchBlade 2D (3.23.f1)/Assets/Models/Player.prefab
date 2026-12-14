@@ -319,6 +319,7 @@ GameObject:
   - component: {fileID: 7790259590019739165}
   - component: {fileID: 7838710767137376581}
   - component: {fileID: 5027167393058749638}
+  - component: {fileID: 6271253467649951056}
   m_Layer: 0
   m_Name: Blade
   m_TagString: PlayerBlade
@@ -446,3 +447,26 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.28, y: 0.36}
   m_EdgeRadius: 0
+--- !u!114 &6271253467649951056
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8570682540188980576}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3694d3b3430bfd84abdbf1e5e13c511f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerWeaponBehavior
+  rotationBase: 78
+  rotationFinal: -10
+  woodAttackSpeed: 0
+  woodResetSpeed: 0
+  pizzaAttackSpeed: 0
+  pizzaResetSpeed: 0
+  gunAttackSpeed: 0
+  gunResetSpeed: 0
+  daggerAttackSpeed: 0
+  daggerResetSpeed: 0
+  player: {fileID: 5202586148259656608}

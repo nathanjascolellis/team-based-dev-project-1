@@ -4,11 +4,14 @@ public class PlayerWeaponBehavior : MonoBehaviour
 {
     // variables used and modified in this script
     bool isAttacking = false;
-    string currentBlade;
+    bool isResetting = false;
+    string currentBlade = "Wooden";
     float attackSpeed;
     float resetSpeed;
 
     // tweakable variables
+    public int rotationBase;
+    public int rotationFinal;
     public float woodAttackSpeed;
     public float woodResetSpeed;
     public float pizzaAttackSpeed;
@@ -24,7 +27,9 @@ public class PlayerWeaponBehavior : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        // initialize speed values
+        attackSpeed = woodAttackSpeed;
+        resetSpeed = woodResetSpeed;
     }
 
     // Update is called once per frame
@@ -37,8 +42,10 @@ public class PlayerWeaponBehavior : MonoBehaviour
     void Attack()
     {
         // activate attacking animation based on current blade
+        isAttacking = true;
 
         // activate reset animation based on current blade
+        isResetting = true;
     }
 
     // NextBlade is called once when the blade switch button is pressed
