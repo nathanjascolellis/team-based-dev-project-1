@@ -67,6 +67,13 @@ public class Scenechanger : MonoBehaviour
           SceneManager.LoadScene("Level 2");
       
       }
+      else if (Input.GetKeyDown(KeyCode.O))
+      {
+          Debug.Log("Level 3 Loaded");
+
+          SceneManager.LoadScene("Level 3");
+      
+      }
     }    
 
     public void SampleSceneControls()
@@ -87,7 +94,7 @@ public class Scenechanger : MonoBehaviour
 
     public void MoveToScene()
     {
-        SceneManager.LoadScene("SampleScene");
+        SceneManager.LoadScene("N/A");
     }
 
     public void MoveToScene(int sceneID)

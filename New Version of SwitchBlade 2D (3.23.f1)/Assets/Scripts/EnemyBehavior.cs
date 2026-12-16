@@ -10,6 +10,7 @@ public class EnemyBehavior : MonoBehaviour
     //My personal stats
     public float Speed = 2;
     public float Gravity = 3;
+    public int damage;
     
     public PlayerScripty2 PlayerControllerScript;
     
@@ -22,8 +23,14 @@ public class EnemyBehavior : MonoBehaviour
     public bool OnGround = false;
     public bool FacingLeft = false;
 
+    void Start()
+    {
+        damage = 5; 
+    }
+
     void Update()
     {
+        
         //I'll use this variable to track the movement I want
         //By default, I move like I moved last frame
         Vector2 vel = RB.linearVelocity;
@@ -50,14 +57,22 @@ public class EnemyBehavior : MonoBehaviour
 
     }
 
-    private void OnCollisionEnter2D(Collision2D other)
+    private void OnCollisionEnter2D(Collision2D collision)
     {
-        //If I hit something, and the collider of mine that
-        //hit it was my nose, turn around
-        if (other.otherCollider == Nose)
+        if(collision.gameObject.tag == "Player")
         {
-            TurnAround();
+            //Debug.Log("hit player");
+            if(transform.position.y + 1 < collision.gameObject.transform.position.y)
+             //if(transform.position.y < collision.gameObject.transform.position.y)
+            {
+                PlayerControllerScript.TakeDamage(damage);
+            }
+            else if (transform.position.x < collision.gameObject.transform.position.x)
+            {
+                PlayerControllerScript.TakeDamage(damage);
+            }
         }
+        
     }
 
     //Toggle me to turn around
@@ -96,4 +111,5 @@ public class EnemyBehavior : MonoBehaviour
             // Debug.Log("change direction");
         }
     }
+    
 }

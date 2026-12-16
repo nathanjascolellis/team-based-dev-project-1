@@ -12,6 +12,11 @@ public class PlayerScripty2 : MonoBehaviour
     public float jumpForce = 10;
     public bool isJumping = false;
     public float Jumpy = 1;
+    public int maxHealth = 20;
+    public int currentHealth;
+    public HealthBar HealthBarScript;
+    public bool flippedLeft; //keeps track of which way our sprite is currently facing
+    public bool facingLeft; //keeps track of which way our sprite should be face facing
 
     public float Speed = 4;
 
@@ -77,16 +82,7 @@ public class PlayerScripty2 : MonoBehaviour
     }
 
 
-
-    // events that happen when the player collides with something
-    //  void OnCollisionEnter2D(Collision2D other)
-    //  {
-    //     Golpozt GOAL = other.gameObject.GetComponent<Golpozt>();
-    //     if (other.gameObject.CompareTag("GOAL"))
-    // {
-    //  SceneManager.LoadScene("Level 1 Win");
-    // }
-    // }
+    
 
     public void Jump()
     {
@@ -109,21 +105,22 @@ public class PlayerScripty2 : MonoBehaviour
     {
         if(collision.gameObject.tag  == "Platform")
         {
-            if (transform.position.y + 1 < collision.gameObject.transform.position.y)
+            if (transform.position.y <= collision.gameObject.transform.position.y)
             {
-                isJumping = true;
-            }
-
-            if (transform.position.x > collision.gameObject.transform.position.x)
-            {
-                isJumping = true;
+                Debug.Log("too far down!");
             }
 
             else
             {
                 isJumping = false;
             }
-            // isJumping = false;
+            
+        }
+        if(collision.gameObject.tag == "Lava")
+        {
+            // Debug.Log("lava hit");
+            TakeDamage(200);
+            isJumping = false;
         }
     }
     private void MovePlayer()
@@ -146,6 +143,32 @@ public class PlayerScripty2 : MonoBehaviour
         playerBody.linearVelocity = vel;
         //transform.position = newPos;
     }
-   // public void 
+    public void TakeDamage(int damage)
+    {
+        currentHealth -= damage;
+        HealthBarScript.SetHealth(currentHealth);
+
+        if (currentHealth <= 0)
+        {
+            SceneManager.LoadScene("DiedScene");
+        }
+         Debug.Log("take damage");
+    } 
+    void Flip (bool facingLeft)
+    {
+        //Debug.Log("Flip() called. facingRight = " + facingRight);
+        if (facingLeft && !flippedLeft) //if player is facing Left but flipped Right (NOT flipped Left)...
+        {
+
+            transform.Rotate(0, -180, 0);//flip the whole sprite and it's childed Launch point                              
+            flippedLeft = true; //flippedLeft = true
+        }
+        if (!facingLeft && flippedLeft) //if player is facing right (NOT facing Left) but flipped Left...
+        {
+
+            transform.Rotate(0, -180, 0);//flip the whole sprite and it's childed Launch point 
+            flippedLeft = false; //flippedLeft = false
+        }
+    }
 
 }
