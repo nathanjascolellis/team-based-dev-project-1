@@ -6,8 +6,23 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/Title Screen.unity
+    guid: 69d944ab1336d914fb76884e870be332
+  - enabled: 1
     path: Assets/Scenes/Level 1.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/Level 1 Win!.unity
+    guid: 332205ed36da046b1a1255a55ae2f61e
+  - enabled: 1
+    path: Assets/Scenes/DiedScene.unity
+    guid: 79b441411770641d784004af1c8ca0c2
+  - enabled: 1
+    path: Assets/Scenes/Level 2.unity
+    guid: 2cafbb29a9e906d4ca03f77022183811
+  - enabled: 1
+    path: Assets/Scenes/Level 3.unity
+    guid: 8525e764b0ceb44b8a856fc55aca6822
   m_configObjects:
     com.unity.input.settings: {fileID: 11400000, guid: f031488dd8e70ff44a6aa62d9ca6aecb, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

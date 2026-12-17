@@ -49,7 +49,7 @@ public class Scenechanger : MonoBehaviour
         }
       else if (SceneNumber == 3)
       {
-          MoveToScene();
+          StartSceneControls();
       }
        
     }

@@ -8,6 +8,8 @@ TagManager:
   - Goalie
   - EnemyController
   - SwitchWeapon
+  - Lava
+  - Wall
   layers:
   - Default
   - TransparentFX

@@ -116,6 +116,10 @@ public class PlayerScripty2 : MonoBehaviour
             }
             
         }
+        if(collision.gameObject.tag == "Wall")
+        {
+            isJumping = false;
+        }
         if(collision.gameObject.tag == "Lava")
         {
             // Debug.Log("lava hit");
